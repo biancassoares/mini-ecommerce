@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://www.python.org/)   [![MySQL](https://img.shields.io/badge/MySQL-8.0-blue?logo=mysql)](https://www.mysql.com/)   [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)  
 
-> Projeto de portfólio: mini eCommerce com banco de dados MySQL e dados fictícios gerados em Python. Ideal para treinar SQL, integrações e manipulação de dados.
+> Mini eCommerce com banco de dados MySQL e dados fictícios gerados em Python. Ideal para treinar SQL, integrações e manipulação de dados.
 
 ---
 
