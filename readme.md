@@ -1,8 +1,6 @@
 # 🛍️ Mini eCommerce – Sistema de Controle de Vendas
 
-[![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://www.python.org/)  
-[![MySQL](https://img.shields.io/badge/MySQL-8.0-blue?logo=mysql)](https://www.mysql.com/)  
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)  
+[![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://www.python.org/)   [![MySQL](https://img.shields.io/badge/MySQL-8.0-blue?logo=mysql)](https://www.mysql.com/)   [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)  
 
 > Projeto de portfólio: mini eCommerce com banco de dados MySQL e dados fictícios gerados em Python. Ideal para treinar SQL, integrações e manipulação de dados.
 
@@ -39,7 +37,7 @@ O projeto é ideal para fins de **aprendizado, portfólio e testes de SQL**.
 ## ⚙️ Tecnologias
 
 - **Banco de dados:** MySQL  
-- **Linguagem:** Python 3  
+- **Linguagem:** Python 
 - **Bibliotecas:** [Faker](https://faker.readthedocs.io/)  
 
 ---
@@ -51,4 +49,4 @@ O projeto é ideal para fins de **aprendizado, portfólio e testes de SQL**.
 ```bash
 git clone https://github.com/seu-usuario/mini-ecommerce.git
 cd mini-ecommerce
-exit ()
+
